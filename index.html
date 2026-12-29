@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AkHeda - Sígueme en Kick</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+  .notice {
+    position: absolute; left: 28px; top: 42px;
+    display: flex; align-items: center; gap: 16px; min-width: 390px;
+    padding: 17px 25px; border: 2px solid #53fc18; border-radius: 15px;
+    background: linear-gradient(110deg, rgba(8,15,12,.97), rgba(17,28,20,.94));
+    color: #fff; font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 0 0 22px rgba(83,252,24,.30), inset 0 0 18px rgba(83,252,24,.06);
+    opacity: 0; transform: translateX(-125%);
+    pointer-events: none;
+    animation: loop 25s infinite;
+  }
+  .kick-mark {
+    width: 58px; height: 58px; flex: 0 0 58px; display: grid; place-items: center;
+    border-radius: 12px; background: #53fc18; color: #071006;
+    font-size: 23px; font-weight: 900; letter-spacing: -2px; transform: skew(-5deg);
+  }
+  .eyebrow { color: #53fc18; font-size: 13px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; }
+  .headline { font-size: 25px; line-height: 1.05; font-weight: 900; letter-spacing: .3px; }
+  .handle { margin-top: 6px; color: #d7e3d5; font-size: 17px; font-weight: 600; }
+  .handle strong { color: #53fc18; }
+  @keyframes loop {
+    0% { opacity: 0; transform: translateX(-125%); }
+    2.2% { opacity: 1; transform: translateX(0); }
+    17.8% { opacity: 1; transform: translateX(0); }
+    20% { opacity: 0; transform: translateX(-125%); }
+    100% { opacity: 0; transform: translateX(-125%); }
+  }
+</style>
+</head>
+<body>
+  <div class="notice">
+    <div class="kick-mark">KICK</div>
+    <div>
+      <div class="eyebrow">¡EN DIRECTO EN KICK!</div>
+      <div class="headline">¡SÍGUEME TAMBIÉN!</div>
+      <div class="handle">Búscame como <strong>AkHeda</strong></div>
+    </div>
+  </div>
+</body>
+</html>
